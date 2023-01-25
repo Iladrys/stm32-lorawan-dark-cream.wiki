@@ -8,7 +8,7 @@ The main functionality of the project involves gathering of the sensor data - te
 The dark cream team created a [new branch](https://github.com/Iladrys/stm32-lorawan-dark-cream/tree/pio) of the project, in which the revised version is commited into. Every file mentioned is included in this branch
 
 ### Change of programming enviroment
-The first change one can notice is a completely revised file structure and enviroment. The new version is coded using PlatformIO extension for VSCode and has been entirely translated to the version of C++ that does not use .ino format of the Arduino IDE. It now has a platformio.ini file, that is used to configure the extension, a vscode folder that has its information. 
+The first change one can notice is a completely revised file structure and enviroment. The new version is coded using PlatformIO extension for VSCode and has been entirely translated to the version of C++ that does not use .ino format of the Arduino IDE. It now has a platformio.ini file, that is used to configure the extension and a vscode folder that has its information. 
 
 ### Main file structure
 All source files of the project now exist in src folder of the new branch. There are files needed for the sensor configuration - [bme280_sensor.cpp](https://github.com/Iladrys/stm32-lorawan-dark-cream/blob/pio/src/bme280_sensor.cpp) and its [header file](https://github.com/Iladrys/stm32-lorawan-dark-cream/blob/pio/src/bme280_sensor.h), lora related functions in [lora.cpp](https://github.com/Iladrys/stm32-lorawan-dark-cream/blob/pio/src/lora.cpp) and the [main loop](https://github.com/Iladrys/stm32-lorawan-dark-cream/blob/pio/src/main.cpp).
