@@ -15,3 +15,6 @@ All source files of the project now exist in src folder of the new branch. There
 
 LoRa files consist of initializattio function, send message and receive message functionality. 
 The sensor files connect and read data from them.
+
+### Two way communication
+The Master now sends the data request, realized by a hardware interrupt (button press), in the form of number 4. The slave then responds by sending the sensor readings back to the Master. 
