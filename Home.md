@@ -1,1 +1,1 @@
-Welcome to the stm32-lorawan-dark-cream wiki!
+This is the Dark Cream Team project wiki for the STM32 LoRa. To read about it in detail, navigate [Dark Cream Project page](https://github.com/Iladrys/stm32-lorawan-dark-cream/wiki/Dark-Cream-Project-Page).
