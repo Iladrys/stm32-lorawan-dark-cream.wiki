@@ -2,7 +2,7 @@
 This is an update of the [STM LoRa](https://github.com/piotrs112/stm32-lorawan/wiki#stm32-lora) of the Internet of Things project. The instructions for the board and communication setup for the old version are on [README](https://github.com/piotrs112/stm32-lorawan/tree/arduino-ide#readme) of the original project repo.
 
 ## Functionality of previous instances
-The main functionality of the project involves gathering of the sensor data - temperature, pressure, himidity and altitude - by the slave board and transmitting it to the master through LoRa. The packets are sent every 5s and the data is then written to serial port for the ease of viewing. The communication functions in master-slave mode only.
+The main functionality of the project involves gathering of the sensor data - temperature, pressure, humidity and altitude - by the slave board and transmitting it to the master through LoRa. The packets are sent every 5s and the data is then written to serial port for the ease of viewing. The communication functions in master-slave mode only.
 
 ## Dark cream additions
 The dark cream team created a [new branch](https://github.com/Iladrys/stm32-lorawan-dark-cream/tree/pio) of the project, in which the revised version is commited into. Every file mentioned is included in this branch
